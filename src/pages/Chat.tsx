@@ -40,7 +40,7 @@ export default function Chat() {
           <h1 className="font-semibold">New Conversation</h1>
         </header>
         {/* // Message list */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-7">
+        <div className="flex-1 overflow-y-auto custom-scrollbar p-4 sm:p-7">
           <MessageList messages={messages} onCitationClick={handleCitation} />
         </div>
 
@@ -50,7 +50,7 @@ export default function Chat() {
         </div>
       </section>
 
-      <aside className="hidden w-85 shrink-0 overflow-y-auto border p-5 xl:block">
+      <aside className="hidden w-85 shrink-0 overflow-y-auto custom-scrollbar border p-5 xl:block">
         {panel}
       </aside>
     </div>

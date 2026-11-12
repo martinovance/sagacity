@@ -5,7 +5,7 @@ export async function* streamChat(
   req: ChatRequest,
   signal?: AbortSignal,
 ): AsyncGenerator<ChatStreamEvent> {
-  const res = await fetch(`${base_url}/stream/chat`, {
+  const res = await fetch(`${base_url}/chat/stream`, {
     method: "POST",
     signal,
     headers: {
