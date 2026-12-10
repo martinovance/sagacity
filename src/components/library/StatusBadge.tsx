@@ -6,7 +6,7 @@ export default function StatusBadge({ doc }: { doc: LibraryDocument }) {
     doc.status === "ready"
       ? "Ready"
       : doc.status === "indexing"
-        ? `Indexing ${doc.progress ?? 0}`
+        ? `Indexing ${doc.progress ?? 0}%`
         : "Retry needed";
 
   return (

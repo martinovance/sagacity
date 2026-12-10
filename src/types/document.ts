@@ -1,4 +1,4 @@
-export type DocumentStatus = "ready" | "indexing" | "field";
+export type DocumentStatus = "ready" | "indexing" | "failed";
 
 export interface LibraryDocument {
   id: string;

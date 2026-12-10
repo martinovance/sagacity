@@ -7,8 +7,8 @@ function Passage({ source }: { source: Source }) {
   return (
     <>
       {source.passage.slice(0, a)}
-      <mark className="bg-cite px-0.5 text-cite-background">
-        {source.passage.slice(a, b)}
+      <mark className="bg-cite px-0.5 text-cite-foreground">
+        {source.passage.slice(b)}
       </mark>
       {source.passage.slice}
     </>
@@ -34,8 +34,13 @@ export default function SourcesPanel({ sources, activeId, onSelect }: Props) {
             s.id === activeId && "ring-1 ring-primary",
           )}
         >
-          <div className="font-semibold">{s.documentName}</div>
-          <div className="text=xs text-muted-foreground">
+          <div
+            className="font-semibold line-clamp-2 wrap-anywhere"
+            title={s.documentName}
+          >
+            {s.documentName}
+          </div>
+          <div className="text-xs text-muted-foreground">
             {s.page ? `page ${s.page} · ` : ""}Relevance{" "}
             {s.relevance.toFixed(2)}
           </div>

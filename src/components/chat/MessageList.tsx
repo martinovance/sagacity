@@ -13,7 +13,7 @@ export default function MessageList({ messages, onCitationClick }: Props) {
         m.role === "user" ? (
           <div
             key={m.id}
-            className="max-w-3/4 self-end rouded-2xl rounded-br-sm bg-primary px-4 py-3 text-primary-foreground"
+            className="max-w-3/4 self-end rounded-2xl rounded-br-sm bg-primary px-4 py-3 text-primary-foreground"
           >
             {m.content}
           </div>

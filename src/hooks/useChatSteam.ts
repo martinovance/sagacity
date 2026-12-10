@@ -1,4 +1,4 @@
-import { streamChat } from "@/services/ChatService";
+import { streamChat } from "@/services/chatService";
 import type { Message } from "@/types/chat";
 import { useCallback, useRef, useState } from "react";
 

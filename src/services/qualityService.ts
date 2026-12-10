@@ -7,7 +7,7 @@ export const compareRetrieval = async (
   question: string,
 ): Promise<CompareResult> => {
   try {
-    const { data } = await Api.post("/qualify/compare", { question });
+    const { data } = await Api.post("/quality/compare", { question });
     return data;
   } catch (e) {
     throw new Error(handleApiError(e as IError));

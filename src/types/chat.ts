@@ -18,7 +18,7 @@ export interface Message {
 
 export interface ChatRequest {
   question: string;
-  conversartionId?: string;
+  conversationId?: string;
   useRerank: boolean;
 }
 

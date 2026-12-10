@@ -3,12 +3,11 @@ import type { IError } from "@/types/error";
 
 const handleApiError = (error: IError) => {
   if (import.meta.env.DEV) {
-    // eslint-disable-next-line
     console.warn(
       "[Axios Error]",
       error,
       error?.response?.data?.message,
-      error?.message
+      error?.message,
     );
   }
 
